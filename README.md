@@ -7,7 +7,7 @@ Untuk mendapatkan API Key, ikuti langkah berikut:
 ### 🔑 Dapatkan API Key dari Bot Telegram:
 1. **Buka Telegram** dan cari bot: `@orkutin_bot`
 2. **Start bot** tersebut
-3. **Tunggu INLINE KEYBOARD** muncul di bawah chat
+3. **Tunggu BOT** muncul di bawah chat
 4. **Klik tombol "Generate API Key"** atau "Buat API Key"
 5. **Salin API Key** yang diberikan oleh bot
 6. **Simpan API Key** dengan aman
